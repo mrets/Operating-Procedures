@@ -6,7 +6,7 @@ A common task for many users of the M-RETS is viewing generator information.
 
 ## Notes About the Entity
 
-Generators are any kind of facility that produces renewable energy. A Generator is a complex entity including many relationships to other objects the system.
+Generators are any kind of facility that produces eligible energy. A Generator is a complex entity including many relationships to other objects the system.
 
 ## The Basic Call
 
@@ -95,4 +95,4 @@ Depending on if your organization owns a generator or not, different information
 
 ## For Market Administrator Organizations
 
-Market Administrator Organizations do not own generators but have visibility to their participant organization's generators. The 'GET' Generators call for a Market Admin org will return all generators that issued RECs that are for sale by a participant organization.
+Market Administrator Organizations do not own generators but have visibility to their participant organization's generators. The 'GET' Generators call for a Market Admin org will return all generators that issued Certificates that are for sale by a participant organization.

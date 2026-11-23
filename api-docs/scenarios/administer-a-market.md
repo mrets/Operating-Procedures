@@ -8,7 +8,7 @@ To Register as Market Admin, please contact the System Admin.
 
 M-RETS has developed several endpoints specifically designed to meet Market Administrator's needs:
 * Get all active Participants
-* GET RECs (Market eligible)
+* GET Certificates (Market eligible)
 * Update Certificate Quantity status to encumbered to prevent transactions in the M-RETS system
 * Create a Market Transaction
 
@@ -17,11 +17,11 @@ The Market Administrator establishes a new “Market”. The Market Administrato
 
 1. The Market Administrator has the ability to invite an unlimited number of participants to this Market. Currently this part of the process is completed through the M-RETS interface. The Market Admin can select who to send invites to from a list of organizations in the M-RETS. The invites trigger email notifications for both parties. Participants can accept the invitation by logging into the M-RETS and clicking "Accept" on the notification. The list of Participants who have accepted the invite is available via API to the Market Administrator.
 
-2. Upon accepting an invite to a Market, a special active Market Account would be automatically created for the Participant as well as a designated account where purchased RECs will be deposited. Participants can transfer Certificates to the designated Market Account. This is completed as a standard Internal Transfer. While in this account, the certificates are visible to the Market Administrator and become available to be posted to the external market platform. The Certificates by default have the status of “unencumbered”, but when the Market Administrator wants to post them on an external platform, they can update the status via API to “encumbered”. While posted on the external market, it is the Market Administrator’s responsibility to ensure Certificates have been set to “encumbered”. This ensures that they can’t be transacted on in the M-RETS system. Before a Market Participant can remove certificates from the Market Account they must be set to unencumbered. Only the Market Admin can return Certificates to an “unencumbered” status.
+2. Upon accepting an invite to a Market, a special active Market Account would be automatically created for the Participant as well as a designated account where purchased Certificates will be deposited. Participants can transfer Certificates to the designated Market Account. This is completed as a standard Internal Transfer. While in this account, the certificates are visible to the Market Administrator and become available to be posted to the external market platform. The Certificates by default have the status of “unencumbered”, but when the Market Administrator wants to post them on an external platform, they can update the status via API to “encumbered”. While posted on the external market, it is the Market Administrator’s responsibility to ensure Certificates have been set to “encumbered”. This ensures that they can’t be transacted on in the M-RETS system. Before a Market Participant can remove certificates from the Market Account they must be set to unencumbered. Only the Market Admin can return Certificates to an “unencumbered” status.
 
 3. When a sale is completed in the external market, the Market Administrator has the ability to conduct a “Market Transaction” in the M-RETS via API. This includes creating a seamless transaction that sends Certificates from the Seller to the Market Admin, then from Market Admin to the buyer. Structuring the Market Transaction in this way gives the Market Administrator the ability to expose or not the identities of the buyer and seller in any transaction.
 
-Purchased RECs would be deposited into the designated Active RECs account of the purchasing party. The status of these RECs would be returned to “active” and they would no longer be available for sale.
+Purchased Certificates would be deposited into the designated Active Certificates account of the purchasing party. The status of these Certificates would be returned to “active” and they would no longer be available for sale.
 
 ## 1. Market Participants
 
@@ -54,9 +54,9 @@ Purchased RECs would be deposited into the designated Active RECs account of the
 
 ## 2. Encumber/Unencumber a Certificate Quantity
 
-### Get All RECs
+### Get All Certificates
 
-The general `GET RECs` call for a Market Admin will return all RECs in the M-RETS that are in any of the Market's Participants' Market Accounts.
+The general `GET Certificates` call for a Market Admin will return all Certificates in the M-RETS that are in any of the Market's Participants' Market Accounts.
 
 	GET v1/public/rec/certificate_quantities
 
@@ -90,7 +90,7 @@ The general `GET RECs` call for a Market Admin will return all RECs in the M-RET
 }
 ```
 
-### GET RECs from a Participant's dedicated Market Account
+### GET Certificates from a Participant's dedicated Market Account
 
 To return only the Certificates from a specific Participant's dedicated Market Account:
 

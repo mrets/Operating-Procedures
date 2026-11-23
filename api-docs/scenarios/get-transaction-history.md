@@ -58,7 +58,7 @@ View all of your pending Transactions:
 v1/public/rec/transaction_details?filter[transaction_type]=retirement
 ```
 
-View all of your issued RECs from a specific vintage, say Jan-Dec of 2019.
+View all of your issued Certificates from a specific vintage, say Jan-Dec of 2019.
 ```
 v1/public/rec/transaction_details?filter[transaction_type]=issuance&filter[vintage_start]=2019-01-01&filter[vintage_end]=2019-12-31
 ```
@@ -69,7 +69,7 @@ View all of your incoming transactions from a specific Organization id "00000000
 v1/public/rec/transaction_details?filter[from_organization]=00000000-0000-0000-0000-000000000001
 ```
 
-View all of your Transactions of RECs issued to a specific Generator id "00000000-0000-0000-0000-000000000001".
+View all of your Transactions of Certificates issued to a specific Generator id "00000000-0000-0000-0000-000000000001".
 ```
 v1/public/rec/transaction_details?filter[generator]=00000000-0000-0000-0000-000000000001
 ```

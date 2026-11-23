@@ -2,7 +2,7 @@
 
 ## Certificates
 
-* <a href="https://mrets.github.io/Operating-Procedures/api-docs/scenarios/get-recs" target="_blank">GET REC Inventory</a>
+* <a href="https://mrets.github.io/Operating-Procedures/api-docs/scenarios/get-recs" target="_blank">GET Certificate Inventory</a>
 
 ## Transactions
 

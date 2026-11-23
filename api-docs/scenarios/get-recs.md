@@ -1,12 +1,12 @@
-# Get REC Inventory
+# Get Certificate Inventory
 
 ## Use Case
 
-A common task for most of users of the M-RETS is viewing their Active REC inventory.
+A common task for most of users of the M-RETS is viewing their Active Certificate inventory.
 
 ## Notes About the Entity
 
-RECs in the M-RETS system are represented on a basic level by the Certificate Quantity and (capital "C") Certificate objects. A Certificate is created upon issuance and contains information consistent with the whole batch of certificates, such as the vintage, generator, and fuel type. A Certificate is generally considered immutable after creation. A single Certificate Quantity associated with the Certificate is also created upon issuance. This represents all of the certificates that were created in that issuance and contains key information about the start and end serial numbers. During the lifetime of this Certificate Quantity it may be split during the transaction process an unlimited number of times.
+Certificates in the M-RETS system are represented on a basic level by the Certificate Quantity and (capital "C") Certificate objects. A Certificate is created upon issuance and contains information consistent with the whole batch of certificates, such as the vintage, generator, and fuel type. A Certificate is generally considered immutable after creation. A single Certificate Quantity associated with the Certificate is also created upon issuance. This represents all of the certificates that were created in that issuance and contains key information about the start and end serial numbers. During the lifetime of this Certificate Quantity it may be split during the transaction process an unlimited number of times.
 
 For example, say we have a Certificate Quantity representing 100 certificates and 50 of them are transfered to another Organization. We would go from having one Certificate Quantity representing all 100 certificates owned by Organization A to two Certificate Quantities, one in Organization A and one in Organization B, each representing 50 certificates.
 
@@ -50,37 +50,37 @@ v1/public/rec/certificate_quantities?sort=created_at
 
 Other things you may want to do with this endpoint could include:
 
-View all of your retired RECs:
+View all of your retired Certificates:
 
 ```
 v1/public/rec/certificate_quantities?filter[status]=retired
 ```
 
-View all of your active RECs from a specific vintage, say Jan-Dec of 2019.
+View all of your active Certificates from a specific vintage, say Jan-Dec of 2019.
 
 ```
 v1/public/rec/certificate_quantities?filter[status]=active&filter[vintage_start]=2019-01&filter[vintage_end]=2019-12
 ```
 
-View all of your retired RECs retired for the MN RPS in 2018.
+View all of your retired Certificates retired for the MN RPS in 2018.
 
 ```
 v1/public/rec/certificate_quantities?filter[status]=retired&filter[retirement_type]=State/Provincial Portfolio Standard&filter[retired_to]=MN&filter[retirement_period_start]=2018-01-01&filter[retirement_period_end]=2018-12-31
 ```
 
-View all of your Active RECs in a specific Account id "00000000-0000-0000-0000-000000000001".
+View all of your Active Certificates in a specific Account id "00000000-0000-0000-0000-000000000001".
 
 ```
 v1/public/rec/certificate_quantities?filter[status]=active&filter[account_id]=00000000-0000-0000-0000-000000000001
 ```
 
-View all of your Active RECs with a specific Fuel Type id "00000000-0000-0000-0000-000000000001".
+View all of your Active Certificates with a specific Fuel Type id "00000000-0000-0000-0000-000000000001".
 
 ```
 v1/public/rec/certificate_quantities?filter[status]=active&filter[fuel_type]=00000000-0000-0000-0000-000000000001
 ```
 
-View all of your Active RECs with a specific Eligibility with slug "hydro".
+View all of your Active Certificates with a specific Eligibility with slug "hydro".
 
 ```
 v1/public/rec/certificate_quantities?filter[status]=active&filter[eligibility]=hydro
@@ -92,4 +92,4 @@ The M-RETS API by default returns paginated results of 25 records. With a maximu
 
 ## For Market Administrator Organization
 
-Market Administrator Organizations do not own RECs but have visibility on the participant organization's active RECs in the participant's designated Market Admin account.
+Market Administrator Organizations do not own Certificates but have visibility on the participant organization's active Certificates in the participant's designated Market Admin account.

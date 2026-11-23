@@ -9,7 +9,7 @@ By joining a Market on the M-RETS platform, users can seamlessly participate in 
 
 1. From the Participant’s perspective, the process will begin when they receive an invite from the Market Administrator. They can either accept or reject the invite.
 
-2. If the Participant accepts, two dedicated accounts will be created in the Participant’s organizations:  a Market account and a designated purchased RECs account. To make Certificates eligible to be posted to a Market, a Participant will need to move the Certificates to the Market Account.
+2. If the Participant accepts, two dedicated accounts will be created in the Participant’s organizations:  a Market account and a designated purchased Certificates account. To make Certificates eligible to be posted to a Market, a Participant will need to move the Certificates to the Market Account.
 
 While in this account, the Certificates are visible to the Market Administrator and can be posted on the external market. To ensure Certificates are not transacted on while posted on an external market, in the M-RETS the Market Admin will apply the status of "encumbered". While Certificates are encumbered, they are not eligible for any other kind of transaction in the M-RETS.
 
@@ -207,7 +207,7 @@ Once the draft transaction is completed it needs to be enqueued with this call:
 
 ### Leaving a Market
 
-To leave a Market first make sure there are no recs on the To Sell account:
+To leave a Market first make sure there are no Certificates on the To Sell account:
 
     POST /v1/public/rec/programs/<market program uuid>/leave
 ##### Response
