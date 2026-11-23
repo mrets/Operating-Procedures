@@ -6,7 +6,7 @@ A common task for many users of the M-RETS is viewing generator information.
 
 ## Notes About the Entity
 
-Generators are any kind of facility that produces eligible energy. A Generator is a complex entity including many relationships to other objects the system.
+Generators are any kind of facility that produces eligible energy. A Generator is a complex entity including many relationships to other objects in the system.
 
 ## The Basic Call
 

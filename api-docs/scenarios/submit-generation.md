@@ -4,7 +4,7 @@
 
 Any registered generator is eligible to issue certificates. Generation is usually submitted monthly for large generators and can be submitted annually for generators under 150kW.
 
-M-RETS issues 1 Certificate for each MWh submit.
+M-RETS issues 1 Certificate for each MWh submitted.
 
 ## Notes About the Entity
 

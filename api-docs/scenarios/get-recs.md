@@ -2,7 +2,7 @@
 
 ## Use Case
 
-A common task for most of users of the M-RETS is viewing their Active Certificate inventory.
+A common task for most users of M-RETS is viewing their Active Certificate inventory.
 
 ## Notes About the Entity
 
