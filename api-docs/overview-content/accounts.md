@@ -1,6 +1,6 @@
 # Account Overview
 
-Accounts are the holding vessels for Certificates within the M-RETS System. Certificates must always live in one and only one Account.
+Accounts are the holding vessels for Certificates within the M-RETS System. Certificates must always live in one and only one Account at a time.
 Account Types
 
 M-RETS supports two Account types; Active Accounts and Retirement Accounts. Users can transfer Certificates to specific accounts manually or automatically upon upload. Each Account has a unique identification number. Users may attach aliases to Accounts for ease of reference (e.g., by state, by product name, etc.).
