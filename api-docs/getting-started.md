@@ -8,9 +8,9 @@ This page describes what’s possible to build with our available tools and APIs
 
 The M-RETS API provides nearly all of the functionality available through the platform's user interface. This includes but is not limited to:
 
-* Retrieving your full inventory of active and retired RECs
+* Retrieving your full inventory of active and retired Certificates
 * Creating and updating generators
-* Submitting generation data and issuing RECs
+* Submitting generation data and issuing Certificates
 * Completing an internal, external, export transaction
 * Retiring certificates for voluntary or compliance purposes
 * Participating in a program
